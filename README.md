@@ -1,6 +1,6 @@
 ﻿# Звуковые оповещения Claude Code (Windows)
 
-## Установка на новом ПК (PowerShell)
+## Установка
 
 Если нет Git: `winget install --id Git.Git -e`, потом открыть PowerShell заново.
 
@@ -9,9 +9,8 @@ git clone https://github.com/dedegon/claude-code-sound.git "$env:USERPROFILE\cla
 powershell -ExecutionPolicy Bypass -File "$env:USERPROFILE\claude-code-sound\install.ps1"
 ```
 
-## Обновить копию на GitHub после изменений
+## Обновить
 
 ```
 powershell -ExecutionPolicy Bypass -File "$env:USERPROFILE\claude-code-sound\publish.ps1" -RepoUrl https://github.com/dedegon/claude-code-sound.git
 ```
-
